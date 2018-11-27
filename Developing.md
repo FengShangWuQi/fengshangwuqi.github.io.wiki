@@ -1,2 +1,5 @@
-- [x] Gatsby V2
+## Gatsby [V2]
   - [x] TypeScript
+
+## Tools
+  - [x] Prettier
