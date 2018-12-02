@@ -1,6 +1,7 @@
 ## Gatsby [V2]
   - [x] [TypeScript](https://www.typescriptlang.org/)
   - [x] [glamor](https://github.com/threepointone/glamor)
+  - [x] [Storybook](https://storybook.js.org/)
 
 ## Tools
   - [x] [Prettier](https://prettier.io/)
