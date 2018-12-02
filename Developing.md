@@ -8,3 +8,4 @@
   - [x] [commitlint](https://marionebl.github.io/commitlint/#/)
   - [x] [husky](https://github.com/typicode/husky)
   - [x] [lint-staged](https://github.com/okonet/lint-staged)
+  - [x] [npm-check](https://github.com/dylang/npm-check)
