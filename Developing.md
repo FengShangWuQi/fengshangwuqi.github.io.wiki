@@ -2,6 +2,7 @@
   - [x] [TypeScript](https://www.typescriptlang.org/)
   - [x] [glamor](https://github.com/threepointone/glamor)
   - [x] [Storybook](https://storybook.js.org/)
+  - [x] [Netlify](https://app.netlify.com/)
 
 ## Tools
   - [x] [Prettier](https://prettier.io/)
